@@ -5,6 +5,7 @@ Regras para ao Desenvolvimento:
 2. Ao baixar o Projeto sempre rodar o "flutter packages get" para baixar os pacotes.
 3. Não pegar mais de uma Issue para resolver, resolver uma e somente após ser testada pega a próxima.
 4. Ao pegar uma nova Issue, verificar se as dependências foram finalizadas.
+5. Iniciar uma nova branch para cada tarefa. *IMPORTANTE, não trabalhar na Master.
 
 # Teste
 
